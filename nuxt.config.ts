@@ -15,6 +15,6 @@ export default defineNuxtConfig({
     },
   },
   routeRules: {
-    '/': { redirect: { to: '/common/', statusCode: 301 } },
+    '/': { redirect: { to: '/common', statusCode: 301 } },
   },
 });

@@ -62,43 +62,6 @@ async function fetchSectionMenu(section: string) {
     common: [
       { type: 'title', label: '기본설정' },
       { type: 'link', icon: 'tune', label: '기본정보', to: '/common' },
-      { type: 'title', label: '경험치 설정' },
-      { type: 'link', icon: 'palette', label: '경험치 지급 설정', to: '/common/ex-config' },
-      { type: 'link', icon: 'settings', label: '레벨 설정', to: '/common/lv-config' },
-      { type: 'title', label: '회원가입' },
-      {
-        type: 'link',
-        icon: 'palette',
-        label: '회원가입 정책관리(예정)',
-        to: '/common/join-config',
-      },
-      {
-        type: 'link',
-        icon: 'palette',
-        label: '회원가입 항목관리(예정)',
-        to: '/common/join-item-config',
-      },
-      { type: 'title', label: 'SMS' },
-      { type: 'link', icon: 'palette', label: 'SMS 설정(예정)', to: '/common/sms-config' },
-      {
-        type: 'link',
-        icon: 'palette',
-        label: '수신거부 설정(예정)',
-        to: '/common/block-sms-config',
-      },
-      { type: 'title', label: '이메일' },
-      {
-        type: 'link',
-        icon: 'palette',
-        label: '전체 메일 발송 설정(예정)',
-        to: '/common/bulk-email-config',
-      },
-      {
-        type: 'link',
-        icon: 'palette',
-        label: '자동 메일 발송 설정(예정)',
-        to: '/common/auto-email-config',
-      },
     ],
     member: [
       { type: 'title', label: '회원 관리' },

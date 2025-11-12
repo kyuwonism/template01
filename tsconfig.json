@@ -1,0 +1,22 @@
+// https://nuxt.com/docs/guide/concepts/typescript
+// "extends": "./.nuxt/tsconfig.json"
+{
+  "extends": "./.nuxt/tsconfig.json",
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    // "moduleResolution": "Bundler",
+    "moduleResolution": "node",
+    "strict": true,
+    "baseUrl": ".",
+    "types": ["node", "nuxt"],
+    "paths": {
+      "#app": [".nuxt/types/app"],
+      "~/*": ["./*"],
+      "@/*": ["./*"]
+    },
+    "noEmit": true,
+    "skipLibCheck": true
+  },
+  "exclude": ["node_modules", ".output", ".nuxt"]
+}

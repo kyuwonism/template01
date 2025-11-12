@@ -1,0 +1,8 @@
+{
+  "editor.defaultFormatter": "esbenp.prettier-vscode", // Prettier를 기본 포맷터로
+  "editor.formatOnSave": true,                         // 저장 시 포맷 적용
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"                  // ESLint 자동 수정(원하면)
+  },
+  "eslint.validate": ["javascript", "typescript", "vue"]
+}
